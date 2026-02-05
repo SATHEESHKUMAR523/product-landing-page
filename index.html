@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FASHION STORE</title>
+    <link rel="icon" href="assests/icon.avif">
+    <!-- css -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- bootstrap cnd -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+    <!-- bootstrap icon -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+
+
+</head>
+
+<body>
+
+    <!-- navigation bar -->
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark p-4 sticky-top ">
+        <div class="container-fluid ">
+            <a class="navbar-brand text-white fs-1" href="#">Fashion</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navBar"
+                aria-controls="navBar" aria-expanded="false" aria-label="toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navBar">
+                <ul class="navbar-nav ms-auto px-4 align-items-center  ">
+                    <li class="nav-item  fs-4"><a class="nav-link" href="#">Home</a></li>
+                    <li class="nav-item  fs-4"><a class="nav-link" href="mens.html">Men</a></li>
+                    <li class="nav-item  fs-4"><a class="nav-link" href="womens.html">Women</a></li>
+                    <li class="nav-item fs-4"><a class="nav-link" href="kids.html">Kids</a></li>
+                    <li class="nav-item ms-3">
+                        <a class="nav-link position-relative text-secondary" href="#">
+                            <i class="bi bi-cart3 fs-4"></i>
+                            <span
+                                class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger">
+                                0
+                            </span>
+                        </a>
+                    </li>
+                </ul>
+
+            </div>
+
+        </div>
+
+    </nav>
+
+    <!-- hero section -->
+
+    <section class="hero d-flex align-items-center text-white " id="home">
+        <div class="container text-center">
+            <h1 class="display-4 fw-bold">New Fashion Collection</h1>
+            <p class="fs-4">Trendy Styles for Men, Women & Kids</p>
+            <a class="btn btn-danger btn-lg mt-3" href="#category">Shop Now</a>
+        </div>
+    </section>
+
+
+    <!-- category section -->
+
+    <section class="container my-5" id="category">
+        <h2 class="text-center mb-4">shop my category</h2>
+        <div class="row g-4">
+            <!-- card1 -->
+            <div class="col-md-4">
+                <div class="card text-center">
+                    <img src="assests/male img.jpg" class="card-img-top " alt="shirt image">
+                    <div class="card-body">
+                        <h5><a href="mens.html" class="Collection-link">men</a></h5>
+                    </div>
+                </div>
+            </div>
+            
+
+            <!-- card 2 -->
+
+
+             <div class="col-md-4">
+                <div class="card text-center">
+                    <img src="assests/women img.jpg" class="card-img-top " alt="shirt image">
+                    <div class="card-body">
+                        <h5><a href="womens.html"class="Collection-link">women</a></h5>
+                    </div>
+                </div>
+            </div>
+
+
+            <!-- card 3 -->
+              <div class="col-md-4">
+                <div class="card text-center">
+                    <img src="assests/kids img.jpg" class="card-img-top" alt="shirt image">
+                    <div class="card-body">
+                        <h5 ><a href="kids.html" class="Collection-link">kids</a></h5>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+
+
+<!-- footer -->
+
+<footer class="bg-dark text-white pt-5">
+
+    <div class="container ">
+        <div class="row">
+
+            <!-- brand info -->
+
+            <div class="col-md-5 mb-4">
+
+                <h2 class="fw-bold">fashion</h2>
+                 <p class="text-secondary">
+                    Discover the latest fashion trends for Men, Women & Kids.
+                    Quality styles at affordable prices.
+                </p>
+
+                <div class="footer-links">
+                    <a href="#" class="text-white me-3 fs-4"><i class="bi bi-facebook"></i></a>
+                    <a href="#" class="text-white me-3 fs-4"><i class="bi bi-instagram"></i></a>
+                    <a href="#" class="text-white me-3 fs-4"><i class="bi bi-twitter-x"></i></a>
+                    <a href="#" class="text-white fs-4"><i class="bi bi-youtube"></i></a>
+                </div>
+
+            </div>
+
+
+             <!-- Customer Service -->
+            <div class="col-md-3  mb-4 ">
+                <h5 class="fw-semibold">Customer Service</h5>
+                <ul class="list-unstyled footer-links">
+                    <li><a href="#" class="text-secondary text-decoration-none">Contact Us</a></li>
+                    <li><a href="#" class="text-secondary text-decoration-none">Returns</a></li>
+                    <li><a href="#" class="text-secondary text-decoration-none">FAQ</a></li>
+                    <li><a href="#" class="text-secondary text-decoration-none">Shipping</a></li>
+                </ul>
+            </div>
+
+              <!-- Newsletter -->
+            <div class="col-md-4 mb-4">
+                <h5 class="fw-semibold">Newsletter</h5>
+                <p class="text-secondary">Subscribe for latest updates</p>
+                <form>
+                    <div class="input-group">
+                        <input type="email" class="form-control" placeholder="Email address">
+                        <button class="btn btn-danger">Subscribe</button>
+                    </div>
+                </form>
+            </div>
+            
+
+
+
+        </div>
+
+        <hr class="border-secondary">
+        <div class="text-center text-secondary">
+            <p>© 2026 Fashion Store. All Rights Reserved.</p>
+
+        </div>
+
+    </div>
+
+</footer>
+
+
+
+    <!-- js -->
+    <script src="js/script.js"></script>
+
+    <!-- bootstrap cnd -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>
+
+
